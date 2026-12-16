@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "soldOut": false,
+      "title": "FTCN Cross Black Tee",
+      "image": "assets/images/uploads/camiftcnblack.png",
+      "alt": "FTCN Cross Black Tee",
+      "link": "https://fetuccini.bandcamp.com/merch/f-t-c-n-ediciones-t-shirt-2"
+    },
+    {
       "title": "FTCN longsleeve (white)",
       "image": "assets/images/MERCH/LONGSLEEVEWHITE.png",
       "alt": "FTCN white longsleeve",
@@ -23,13 +30,6 @@
       "backAlt": "FTCN black shirt, back",
       "link": "https://fetuccini.bandcamp.com/merch/telara-a-x-radioactive-lamb-t-shirt-double-cd",
       "soldOut": true
-    },
-    {
-      "soldOut": false,
-      "title": "FTCN Cross Black Tee",
-      "image": "assets/images/uploads/camiftcnblack.png",
-      "alt": "FTCN Cross Black Tee",
-      "link": "https://fetuccini.bandcamp.com/merch/f-t-c-n-ediciones-t-shirt-2"
     }
   ]
 }
